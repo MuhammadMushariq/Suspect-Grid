@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NOIR launcher icon, foreground layer: an aged suspect card with a fedora silhouette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- card shadow -->
+    <path android:fillColor="#000000" android:fillAlpha="0.45"
+        android:pathData="M39.5,30.5h32a4,4 0,0 1,4 4v44a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4v-44a4,4 0,0 1,4 -4z"/>
+    <!-- paper card -->
+    <path android:fillColor="#E8DFC8"
+        android:pathData="M38,28h32a4,4 0,0 1,4 4v44a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4v-44a4,4 0,0 1,4 -4z"/>
+    <!-- portrait halo -->
+    <path android:fillColor="#D9CCAE"
+        android:pathData="M38.53,48a15.47,15.47 0,1 0,30.94 0a15.47,15.47 0,1 0,-30.94 0z"/>
+    <!-- shoulders, neck, head -->
+    <path android:fillColor="#5A4B37"
+        android:pathData="M43.33,64Q44.4,53.87 54,53.33Q63.6,53.87 64.67,64Z"/>
+    <path android:fillColor="#5A4B37"
+        android:pathData="M51.87,49.6h4.26v4.27h-4.26z"/>
+    <path android:fillColor="#5A4B37"
+        android:pathData="M49.47,46.4a4.53,4.53 0,1 0,9.06 0a4.53,4.53 0,1 0,-9.06 0z"/>
+    <!-- fedora: crown, brass hat band, brim -->
+    <path android:fillColor="#5A4B37"
+        android:pathData="M49.2,43.73L50.27,37.87Q54,36.27 57.73,37.87L58.8,43.73Z"/>
+    <path android:fillColor="#C9A24A"
+        android:pathData="M49.55,41.5h8.9v1.5h-8.9z"/>
+    <path android:fillColor="#5A4B37"
+        android:pathData="M45.47,43.73a8.53,1.71 0,1 0,17.06 0a8.53,1.71 0,1 0,-17.06 0z"/>
+    <!-- name plate -->
+    <path android:fillColor="#DDD2B6"
+        android:pathData="M34,67h40v9a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4z"/>
+    <path android:fillColor="#C4B796"
+        android:pathData="M34,66.6h40v0.7h-40z"/>
+    <path android:fillColor="#1C1A17"
+        android:pathData="M45,71.6h18a1,1 0,0 1,0 2h-18a1,1 0,0 1,0 -2z"/>
+    <!-- brass corner brackets -->
+    <path android:strokeColor="#C9A24A" android:strokeWidth="1.6" android:fillColor="#00000000"
+        android:pathData="M36.5,36V30.5H42M66,30.5h5.5V36M71.5,72V77.5H66M42,77.5h-5.5V72"/>
+</vector>
